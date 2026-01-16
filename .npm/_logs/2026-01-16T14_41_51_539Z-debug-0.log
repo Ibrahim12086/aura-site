@@ -1,0 +1,92 @@
+0 verbose cli /data/data/com.termux/files/usr/bin/node /data/data/com.termux/files/usr/bin/npm
+1 info using npm@11.6.2
+2 info using node@v25.3.0
+3 silly config load:file:/data/data/com.termux/files/usr/lib/node_modules/npm/npmrc
+4 silly config load:file:/storage/emulated/0/Download/AURA_GOLD_v11-8_FULL_PROJECT_IBRAHIM_ALI/.npmrc
+5 silly config load:file:/data/data/com.termux/files/home/.npmrc
+6 silly config load:file:/data/data/com.termux/files/usr/etc/npmrc
+7 verbose title npm install openai
+8 verbose argv "install" "openai"
+9 verbose logfile logs-max:10 dir:/data/data/com.termux/files/home/.npm/_logs/2026-01-16T14_41_51_539Z-
+10 verbose logfile /data/data/com.termux/files/home/.npm/_logs/2026-01-16T14_41_51_539Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:1174405120 maxSize:293601280 maxEntrySize:146800640
+13 silly idealTree buildDeps
+14 silly fetch manifest openai@*
+15 silly packumentCache full:https://registry.npmjs.org/openai cache-miss
+16 http fetch GET 200 https://registry.npmjs.org/openai 969ms (cache miss)
+17 silly packumentCache full:https://registry.npmjs.org/openai set size:undefined disposed:false
+18 silly fetch manifest ws@^8.18.0
+19 silly packumentCache full:https://registry.npmjs.org/ws cache-miss
+20 http fetch GET 200 https://registry.npmjs.org/ws 141ms (cache miss)
+21 silly packumentCache full:https://registry.npmjs.org/ws set size:undefined disposed:false
+22 silly fetch manifest bufferutil@^4.0.1
+23 silly packumentCache full:https://registry.npmjs.org/bufferutil cache-miss
+24 http fetch GET 200 https://registry.npmjs.org/bufferutil 133ms (cache miss)
+25 silly packumentCache full:https://registry.npmjs.org/bufferutil set size:undefined disposed:false
+26 silly fetch manifest utf-8-validate@>=5.0.2
+27 silly packumentCache full:https://registry.npmjs.org/utf-8-validate cache-miss
+28 http fetch GET 200 https://registry.npmjs.org/utf-8-validate 128ms (cache miss)
+29 silly packumentCache full:https://registry.npmjs.org/utf-8-validate set size:undefined disposed:false
+30 silly fetch manifest zod@^3.25 || ^4.0
+31 silly packumentCache full:https://registry.npmjs.org/zod cache-miss
+32 http fetch GET 200 https://registry.npmjs.org/zod 327ms (cache miss)
+33 silly packumentCache full:https://registry.npmjs.org/zod set size:undefined disposed:false
+34 silly placeDep ROOT openai@6.16.0 OK for:  want: *
+35 silly reify moves {}
+36 http cache openai@https://registry.npmjs.org/openai/-/openai-6.16.0.tgz 1ms (cache hit)
+37 silly tarball no local data for openai@https://registry.npmjs.org/openai/-/openai-6.16.0.tgz. Extracting by manifest.
+38 http fetch GET 200 https://registry.npmjs.org/openai/-/openai-6.16.0.tgz 59984ms (cache miss)
+39 verbose stack Error: EACCES: permission denied, symlink '../openai/bin/cli' -> '/storage/emulated/0/Download/AURA_GOLD_v11-8_FULL_PROJECT_IBRAHIM_ALI/node_modules/.bin/openai'
+39 verbose stack     at async symlink (node:internal/fs/promises:999:10)
+39 verbose stack     at async Promise.all (index 0)
+39 verbose stack     at async Promise.all (index 0)
+39 verbose stack     at async #createBinLinks (/data/data/com.termux/files/usr/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/rebuild.js:397:5)
+39 verbose stack     at async Promise.allSettled (index 0)
+39 verbose stack     at async #linkAllBins (/data/data/com.termux/files/usr/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/rebuild.js:378:5)
+39 verbose stack     at async #build (/data/data/com.termux/files/usr/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/rebuild.js:161:7)
+39 verbose stack     at async Arborist.rebuild (/data/data/com.termux/files/usr/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/rebuild.js:61:5)
+39 verbose stack     at async [reifyPackages] (/data/data/com.termux/files/usr/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/reify.js:313:11)
+39 verbose stack     at async Arborist.reify (/data/data/com.termux/files/usr/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/reify.js:125:5)
+40 error code EACCES
+41 error syscall symlink
+42 error path ../openai/bin/cli
+43 error dest /storage/emulated/0/Download/AURA_GOLD_v11-8_FULL_PROJECT_IBRAHIM_ALI/node_modules/.bin/openai
+44 error errno -13
+45 error Error: EACCES: permission denied, symlink '../openai/bin/cli' -> '/storage/emulated/0/Download/AURA_GOLD_v11-8_FULL_PROJECT_IBRAHIM_ALI/node_modules/.bin/openai'
+45 error     at async symlink (node:internal/fs/promises:999:10)
+45 error     at async Promise.all (index 0)
+45 error     at async Promise.all (index 0)
+45 error     at async #createBinLinks (/data/data/com.termux/files/usr/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/rebuild.js:397:5)
+45 error     at async Promise.allSettled (index 0)
+45 error     at async #linkAllBins (/data/data/com.termux/files/usr/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/rebuild.js:378:5)
+45 error     at async #build (/data/data/com.termux/files/usr/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/rebuild.js:161:7)
+45 error     at async Arborist.rebuild (/data/data/com.termux/files/usr/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/rebuild.js:61:5)
+45 error     at async [reifyPackages] (/data/data/com.termux/files/usr/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/reify.js:313:11)
+45 error     at async Arborist.reify (/data/data/com.termux/files/usr/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/reify.js:125:5) {
+45 error   errno: -13,
+45 error   code: 'EACCES',
+45 error   syscall: 'symlink',
+45 error   path: '../openai/bin/cli',
+45 error   dest: '/storage/emulated/0/Download/AURA_GOLD_v11-8_FULL_PROJECT_IBRAHIM_ALI/node_modules/.bin/openai'
+45 error }
+46 error
+46 error The operation was rejected by your operating system.
+46 error It is likely you do not have the permissions to access this file as the current user
+46 error
+46 error If you believe this might be a permissions issue, please double-check the
+46 error permissions of the file and its containing directories, or try running
+46 error the command again as root/Administrator.
+47 silly unfinished npm timer reify 1768574514717
+48 silly unfinished npm timer reify:build 1768574577184
+49 silly unfinished npm timer build 1768574577188
+50 silly unfinished npm timer build:deps 1768574577190
+51 silly unfinished npm timer build:link 1768574577202
+52 silly unfinished npm timer build:link:node_modules/openai 1768574577202
+53 verbose cwd /storage/emulated/0/Download/AURA_GOLD_v11-8_FULL_PROJECT_IBRAHIM_ALI
+54 verbose os Linux 4.14.186-25681560
+55 verbose node v25.3.0
+56 verbose npm  v11.6.2
+57 verbose exit -13
+58 verbose code -13
+59 error A complete log of this run can be found in: /data/data/com.termux/files/home/.npm/_logs/2026-01-16T14_41_51_539Z-debug-0.log
